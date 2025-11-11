@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel Interativo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>
+    Bem-vindo ao Painel Interativo!
+  </h1>
+  <div>
+    <h2 id="msgChange">esta mensagem muda ao apertar o botão</h2>
+    <button onclick="msgChange()">clique aqui para mudar!</button>
+  </div>
+  <div>
+    <h2>clique no botão para mega evoluir o garchomp!</h2>
+    <img id="garchomp" src="garchomp.jpg" width="300px" alt="Garchomp">
+  <button onclick="megaEvolve()">Mega Evoluir!</button>
+  </div>
+  <div>
+    <h2 id="hideMsg">
+      Garchomp é um Pokémon grande, bípede e semelhante a um dragão. Seu corpo é predominantemente azul-marinho com alguns detalhes em vermelho e dourado. Possui uma cabeça semelhante à de um tubarão, com apêndices em ambos os lados. Tem longas nadadeiras triangulares que se projetam de seus braços e nadadeiras menores em sua cauda.
+    </h2>
+    <button id="change" onclick="hideText()">esconder o texto</button>
+  </div>
+  <button id="changeText" onclick="changeText()">O melhor pokémon existente é?? (clique aqui para descobrir)</button>
+  <script src="script.js"></script>
+</body>
+</html>
